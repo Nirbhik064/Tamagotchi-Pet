@@ -19,3 +19,6 @@ Now, here is its schematics;
 
 Finally, here is its case.
 <img width="587" height="373" alt="image" src="https://github.com/user-attachments/assets/0af415df-a18f-4b09-88b6-b42f80f10cb3" />
+
+
+Lastly, here is the link to see this project's CAD: https://a360.co/4A0E0Jh
